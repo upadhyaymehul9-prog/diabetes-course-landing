@@ -3,12 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Fasting Sugar vs After-Meal Sugar — What Each Number Means</title>
-<meta name="description" content="Your lab report shows fasting glucose and post-meal glucose — two different numbers that tell two different stories. Here's what each one actually means.">
+<title>Fasting vs After-Meal Sugar Level: Normal Range, Targets and What They Mean</title>
+<meta name="description" content="Fasting and after-meal (PP) sugar levels explained: normal ranges, prediabetes and diabetes cut-offs, targets if you have diabetes, when to test, and why each number goes high.">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Type 2 Diabetes Remission Protocol">
-<meta property="og:title" content="Fasting Sugar vs After-Meal Sugar — What Each Number Means">
-<meta property="og:description" content="Your lab report shows fasting glucose and post-meal glucose — two different numbers that tell two different stories. Here's what each one actually means.">
+<meta property="og:title" content="Fasting vs After-Meal Sugar Level: Normal Range, Targets and What They Mean">
+<meta property="og:description" content="Fasting and after-meal (PP) sugar levels explained: normal ranges, prediabetes and diabetes cut-offs, targets if you have diabetes, when to test, and why each number goes high.">
 <meta property="og:url" content="https://course.accredready.in/fasting-vs-post-meal.html">
 <meta property="og:locale" content="en_IN">
 <meta name="twitter:card" content="summary">
@@ -17,13 +17,25 @@
 <meta property="og:image" content="https://course.accredready.in/logo-512.png">
 <link rel="stylesheet" href="theme-teal.css">
 <style>
-.number-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.3rem;}
-@media(max-width:760px){.number-grid{grid-template-columns:1fr;}}
-.number-card{background:#fff;border:1px solid var(--card-border);border-radius:var(--radius-lg);box-shadow:var(--shadow-md);padding:1.8rem;}
-.number-card h3{font-size:1.05rem;font-weight:800;color:var(--slate-900);margin-bottom:.3rem;}
-.number-card .when{font-size:.8rem;color:var(--slate-500);margin-bottom:1.1rem;}
-.number-card .scale-track{margin:.3rem 0 .5rem;}
-.number-card .scale-labels span{font-size:.68rem;}
+.prose{max-width:760px;margin:0 auto;}
+.prose p,.prose li{font-size:1rem;color:var(--slate-700);line-height:1.7;}
+.prose p{margin:0 0 1rem;}
+.prose ul,.prose ol{margin:0 0 1.1rem 1.2rem;padding:0;}
+.prose li{margin-bottom:.45rem;}
+.prose h2{font-size:1.5rem;color:var(--slate-900);margin:0 0 .9rem;line-height:1.3;}
+.prose h3{font-size:1.08rem;color:var(--slate-900);margin:1.4rem 0 .5rem;}
+.answer-box{background:var(--primary-light);border-left:4px solid var(--primary);border-radius:var(--radius-md);padding:1.2rem 1.4rem;margin:0 auto;max-width:760px;}
+.answer-box p{margin:0;font-size:1.02rem;color:var(--slate-900);line-height:1.65;}
+.answer-box ul{margin:.6rem 0 0 1.2rem;padding:0;}
+.answer-box li{font-size:1rem;color:var(--slate-900);line-height:1.6;margin-bottom:.3rem;}
+.tbl-wrap{overflow-x:auto;margin:0 0 1.2rem;}
+table.data{width:100%;border-collapse:collapse;font-size:.9rem;background:#fff;}
+table.data th,table.data td{border:1px solid var(--card-border);padding:.6rem .7rem;text-align:left;vertical-align:top;color:var(--slate-700);line-height:1.45;}
+table.data th{background:var(--slate-100);color:var(--slate-900);font-weight:700;}
+.warn{background:#fff7ed;border:1px solid #fdba74;border-radius:var(--radius-md);padding:1.1rem 1.3rem;margin:0 0 1.1rem;}
+.warn b{color:#9a3412;}
+.refs li{font-size:.86rem;line-height:1.55;word-break:break-word;}
+.note{font-size:.86rem;color:var(--slate-500);}
 </style>
 <link rel="canonical" href="https://course.accredready.in/fasting-vs-post-meal.html">
 <script type="application/ld+json">{
@@ -33,11 +45,11 @@
    "@type": "WebPage",
    "@id": "https://course.accredready.in/fasting-vs-post-meal.html",
    "url": "https://course.accredready.in/fasting-vs-post-meal.html",
-   "name": "Fasting Sugar vs After-Meal Sugar — What Each Number Means",
-   "description": "Your lab report shows fasting glucose and post-meal glucose — two different numbers that tell two different stories. Here's what each one actually means.",
+   "name": "Fasting vs After-Meal Sugar Level: Normal Range, Targets and What They Mean",
+   "description": "Fasting and after-meal (PP) sugar levels explained: normal ranges, prediabetes and diabetes cut-offs, targets if you have diabetes, when to test, and why each number goes high.",
    "inLanguage": "en",
    "datePublished": "2026-11-05",
-   "dateModified": "2026-11-20",
+   "dateModified": "2026-12-11",
    "isPartOf": {
     "@type": "WebSite",
     "name": "Type 2 Diabetes Remission Protocol",
@@ -54,26 +66,42 @@
    "mainEntity": [
     {
      "@type": "Question",
-     "name": "Which number matters more?",
+     "name": "What is a normal sugar level after a meal?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Neither on its own gives the full picture — that's the point. A normal fasting number doesn't rule out post-meal spikes, and checking only after meals misses how your body manages glucose overnight."
+      "text": "For people without diabetes, after-meal sugar usually comes back below 140 mg/dL within 2 hours. For people with diabetes, the usual target is below 180 mg/dL, 1 to 2 hours after starting the meal."
      }
     },
     {
      "@type": "Question",
-     "name": "How often should I actually check these?",
+     "name": "Which matters more, fasting or after-meal sugar?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "This course's tracking module covers exact frequency and logging, so the pattern becomes visible over time rather than a one-off number you can't interpret."
+      "text": "Neither alone. Fasting shows the overnight picture. After-meal shows how you handle food. HbA1c is the average of both over about three months."
      }
     },
     {
      "@type": "Question",
-     "name": "Why does this matter beyond just knowing the numbers?",
+     "name": "Can a home reading after a meal diagnose diabetes?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Both numbers trace back to the same underlying mechanism — insulin resistance. Understanding where you stand is what makes the nutrition, movement, and tracking modules in this course make sense as a connected system, not separate tips."
+      "text": "No. Diagnosis needs a lab test: fasting sugar, HbA1c or the glucose drink test."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why is my fasting sugar higher than my after-meal sugar?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "This is common in the morning. Overnight liver glucose and early-morning hormones can push fasting sugar up even when meals are handled well."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How often should I check?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It depends on your medicine. People on insulin often check daily. Others may check a few times a week in a pattern. Ask your doctor what suits you."
      }
     }
    ]
@@ -100,7 +128,10 @@
   <div class="nav-container">
     <a href="index.html" class="nav-brand">Type 2 Diabetes Remission Protocol<small>Dr. Mehul Upadhyay</small></a>
     <div class="nav-links">
-      <a href="#numbers">The Two Numbers</a>
+      <a href="#cutoffs">Normal Ranges</a>
+      <a href="#targets">Targets</a>
+      <a href="#testing">How to Test</a>
+      <a href="#why-high">Why It Runs High</a>
       <a href="#tracker">Log Them Free</a>
       <a href="#faqs">FAQs</a>
     </div>
@@ -111,13 +142,21 @@
 <header class="hero">
   <div class="wrap">
     <span class="badge-pill">Two Numbers, Two Different Stories</span>
-    <h1 class="hero-title">Fasting Glucose vs Post-Meal Glucose — What Each One Actually Tells You</h1>
-    <p class="hero-subtitle">HbA1c gives you the three-month average. These two numbers show what's happening day to day — and you can check both yourself, at home, with a glucometer.</p>
-    <div class="byline">By Dr. Mehul Upadhyay &middot; Published 5 November 2026</div>
+    <h1 class="hero-title">Fasting Sugar vs After-Meal Sugar: What Each Number Means</h1>
+    <p class="hero-subtitle">HbA1c gives you the three-month average. Fasting and after-meal sugar show what is happening day to day, and you can check both at home with a glucometer.</p>
+    <div class="byline">By Dr. Mehul Upadhyay &middot; Updated December 2026</div>
     <a class="cta-btn" href="https://www.udemy.com/course/type-2-diabetes-remission-protocol-12-week-system/?referralCode=ED03F1542832A3E4A9B4">See the Course on Udemy &rarr;</a>
     <div class="hero-meta">12-week structured plan &middot; Lifetime access &middot; Certificate of completion</div>
   </div>
 </header>
+
+<section style="padding-top:0;">
+  <div class="wrap">
+    <div class="answer-box">
+      <p><b>Short answer:</b> Fasting sugar shows how your body holds glucose overnight. After-meal sugar shows how it copes with food. A normal fasting number does not rule out high readings after meals. You need both.</p>
+    </div>
+  </div>
+</section>
 
 <section>
   <div class="wrap">
@@ -131,32 +170,104 @@
   </div>
 </section>
 
-<section id="numbers">
+<section id="cutoffs">
   <div class="wrap">
-    <div class="section-header"><span class="section-tag">The Two Numbers, Explained</span><h2 class="section-title">Where you actually land on each scale</h2></div>
-    <div class="number-grid">
-      <div class="number-card">
-        <h3>Fasting glucose</h3>
-        <div class="when">Measured first thing in the morning, before eating or drinking anything except water.</div>
-        <div class="scale-track">
-          <div class="scale-seg" style="background:#16a34a;flex:1;"></div>
-          <div class="scale-seg" style="background:#d97706;flex:0.75;"></div>
-          <div class="scale-seg" style="background:#b91c1c;flex:1.1;"></div>
-        </div>
-        <div class="scale-labels"><span>&lt;100 Normal</span><span>100&ndash;125 Prediabetic</span><span>126+ Diabetic</span></div>
+    <div class="prose">
+      <h2>If you do not have diabetes: the test cut-offs</h2>
+      <div class="tbl-wrap">
+      <table class="data">
+        <tr><th>Test</th><th>Normal</th><th>Prediabetes</th><th>Diabetes</th></tr>
+        <tr><td>Fasting sugar (no food for at least 8 hours)</td><td>Below 100 mg/dL</td><td>100 to 125</td><td>126 or more</td></tr>
+        <tr><td>2-hour sugar after the 75 g glucose drink (OGTT)</td><td>Below 140</td><td>140 to 199</td><td>200 or more</td></tr>
+        <tr><td><a href="hba1c-numbers.html">HbA1c</a></td><td>Below 5.7%</td><td>5.7 to 6.4%</td><td>6.5% or more</td></tr>
+      </table>
       </div>
-      <div class="number-card">
-        <h3>Post-meal (postprandial) glucose</h3>
-        <div class="when">Checked roughly two hours after you start eating.</div>
-        <div class="scale-track">
-          <div class="scale-seg" style="background:#16a34a;flex:1.4;"></div>
-          <div class="scale-seg" style="background:#d97706;flex:0.6;"></div>
-          <div class="scale-seg" style="background:#b91c1c;flex:1;"></div>
-        </div>
-        <div class="scale-labels"><span>&lt;140 Normal</span><span>140&ndash;199 Impaired</span><span>200+ Diabetic</span></div>
+      <p class="note">Source: American Diabetes Association (2025a).</p>
+      <p>The 140 and 200 numbers come from the glucose drink test done in a lab. They are not meant for a reading after a normal meal. A high reading after lunch is a reason to get tested, not a diagnosis. A diagnosis needs a lab test, usually repeated.</p>
+    </div>
+  </div>
+</section>
+
+<section id="targets">
+  <div class="wrap">
+    <div class="prose">
+      <h2>If you have diabetes: the usual targets</h2>
+      <div class="tbl-wrap">
+      <table class="data">
+        <tr><th>Reading</th><th>Usual target for many adults</th></tr>
+        <tr><td>Before meals (including fasting)</td><td>80 to 130 mg/dL</td></tr>
+        <tr><td>1 to 2 hours after the start of a meal</td><td>Below 180 mg/dL</td></tr>
+        <tr><td>HbA1c</td><td>Below 7%</td></tr>
+      </table>
+      </div>
+      <p class="note">Source: American Diabetes Association (2025b). Your doctor may set a different target for you, for example if you are older or get low readings.</p>
+    </div>
+  </div>
+</section>
+
+<section id="testing">
+  <div class="wrap">
+    <div class="prose">
+      <h2>How to test at home</h2>
+      <ul>
+        <li><b>Fasting:</b> first thing in the morning, before tea or food, after at least 8 hours without eating.</li>
+        <li><b>After a meal:</b> count the time from your first bite, not from the end of the meal. Check at 1 to 2 hours. Lab reports often call the 2-hour test PP or PPBS.</li>
+        <li>Wash and dry your hands first. Sugar on your fingers gives a false high reading.</li>
+        <li>Write down what you ate. One reading tells you little. A pattern over two weeks tells you a lot. <a href="tracking-system.html">How to track your numbers</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="why-high">
+  <div class="wrap">
+    <div class="prose">
+      <h2>Why fasting sugar runs high</h2>
+      <ul>
+        <li>Your liver releases glucose overnight. In insulin resistance it releases too much.</li>
+        <li>Early-morning hormones push sugar up before you wake. This is called the dawn phenomenon. <a href="dawn-phenomenon.html">Why mornings are worse</a></li>
+        <li>A late, heavy dinner can still show up in the morning reading.</li>
+      </ul>
+      <h2 style="margin-top:2rem;">Why after-meal sugar runs high</h2>
+      <ul>
+        <li>A meal heavy in rice, roti or sweets, with little dal, vegetables or curd.</li>
+        <li>Eating the carbohydrate first. <a href="food-order.html">Does food order matter?</a></li>
+        <li>Sitting down right after eating.</li>
+      </ul>
+      <p>A short walk helps. In a study of 41 adults with type 2 diabetes, a 10-minute walk after each meal lowered after-meal sugar by 12% compared with one 30-minute walk at any time of day. After dinner, the drop was 22% (Reynolds et al., 2016). <a href="post-meal-walk.html">Walking after meals: how long and how soon</a></p>
+    </div>
+  </div>
+</section>
+
+<section id="patterns">
+  <div class="wrap">
+    <div class="prose">
+      <h2>Reading the two numbers together</h2>
+      <div class="tbl-wrap">
+      <table class="data">
+        <tr><th>Your pattern</th><th>What it often means</th></tr>
+        <tr><td>Fasting normal, after-meal high</td><td>Meals are the main problem. Start with your plate and a walk after meals.</td></tr>
+        <tr><td>Fasting high, after-meal fine</td><td>The overnight rise is the main problem. Look at dinner time and talk to your doctor.</td></tr>
+        <tr><td>Both high</td><td>Both need work. This is where a structured plan helps most.</td></tr>
+      </table>
+      </div>
+      <p class="note">These are common patterns, not a diagnosis. Show your readings to your doctor.</p>
+    </div>
+  </div>
+</section>
+
+<section id="doctor">
+  <div class="wrap">
+    <div class="prose">
+      <h2>When to call your doctor</h2>
+      <div class="warn">
+        <ul style="margin-bottom:0;">
+          <li><b>Below 70 mg/dL is low.</b> Treat it and tell your doctor, especially if you take insulin or sulfonylurea tablets (American Diabetes Association, 2025b). <a href="hypoglycemia.html">Low blood sugar: what to do</a></li>
+          <li>Readings that stay above your target for a week or more.</li>
+          <li>Never change your medicine dose on your own because of home readings.</li>
+        </ul>
       </div>
     </div>
-    <p style="margin-top:1.6rem;text-align:center;max-width:680px;margin-left:auto;margin-right:auto;color:var(--slate-600);font-size:.95rem;">Think of it this way: HbA1c is like your bank's quarterly statement. Fasting and post-meal glucose are like checking your account balance day to day. You need both views to understand the full picture — if you only check fasting and it looks fine, you could be missing dramatic post-meal spikes entirely.</p>
   </div>
 </section>
 
@@ -176,9 +287,24 @@
 <section id="faqs">
   <div class="wrap">
     <div class="section-header"><span class="section-tag">Before You Ask</span><h2 class="section-title">Frequently asked questions</h2></div>
-    <details class="faq-item"><summary>Which number matters more?</summary><p>Neither on its own gives the full picture — that's the point. A normal fasting number doesn't rule out post-meal spikes, and checking only after meals misses how your body manages glucose overnight.</p></details>
-    <details class="faq-item"><summary>How often should I actually check these?</summary><p>This course's tracking module covers exact frequency and logging, so the pattern becomes visible over time rather than a one-off number you can't interpret.</p></details>
-    <details class="faq-item"><summary>Why does this matter beyond just knowing the numbers?</summary><p>Both numbers trace back to the same underlying mechanism — insulin resistance. Understanding where you stand is what makes the nutrition, movement, and tracking modules in this course make sense as a connected system, not separate tips.</p></details>
+    <details class="faq-item"><summary>What is a normal sugar level after a meal?</summary><p>For people without diabetes, after-meal sugar usually comes back below 140 mg/dL within 2 hours. For people with diabetes, the usual target is below 180 mg/dL, 1 to 2 hours after starting the meal.</p></details>
+    <details class="faq-item"><summary>Which matters more, fasting or after-meal sugar?</summary><p>Neither alone. Fasting shows the overnight picture. After-meal shows how you handle food. HbA1c is the average of both over about three months.</p></details>
+    <details class="faq-item"><summary>Can a home reading after a meal diagnose diabetes?</summary><p>No. Diagnosis needs a lab test: fasting sugar, HbA1c or the glucose drink test.</p></details>
+    <details class="faq-item"><summary>Why is my fasting sugar higher than my after-meal sugar?</summary><p>This is common in the morning. Overnight liver glucose and early-morning hormones can push fasting sugar up even when meals are handled well.</p></details>
+    <details class="faq-item"><summary>How often should I check?</summary><p>It depends on your medicine. People on insulin often check daily. Others may check a few times a week in a pattern. Ask your doctor what suits you.</p></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="prose">
+      <h2>References</h2>
+      <ul class="refs">
+        <li>American Diabetes Association Professional Practice Committee for Diabetes. (2025a). 2. Diagnosis and classification of diabetes: Standards of Care in Diabetes&mdash;2026. <i>Diabetes Care, 49</i>(Suppl. 1), S27&ndash;S49. <a href="https://doi.org/10.2337/dc26-S002" rel="nofollow noopener">https://doi.org/10.2337/dc26-S002</a></li>
+        <li>American Diabetes Association Professional Practice Committee for Diabetes. (2025b). 6. Glycemic goals, hypoglycemia, and hyperglycemic crises: Standards of Care in Diabetes&mdash;2026. <i>Diabetes Care, 49</i>(Suppl. 1), S132&ndash;S149. <a href="https://doi.org/10.2337/dc26-S006" rel="nofollow noopener">https://doi.org/10.2337/dc26-S006</a></li>
+        <li>Reynolds, A. N., Mann, J. I., Williams, S., &amp; Venn, B. J. (2016). Advice to walk after meals is more effective for lowering postprandial glycaemia in type 2 diabetes mellitus than advice that does not specify timing: A randomised crossover study. <i>Diabetologia, 59</i>(12), 2572&ndash;2578. <a href="https://doi.org/10.1007/s00125-016-4085-2" rel="nofollow noopener">https://doi.org/10.1007/s00125-016-4085-2</a></li>
+      </ul>
+    </div>
   </div>
 </section>
 
