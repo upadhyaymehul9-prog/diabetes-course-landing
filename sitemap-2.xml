@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://course.accredready.in/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -317,5 +317,17 @@
     <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://course.accredready.in/myths.html</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://course.accredready.in/tracking-system.html</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://course.accredready.in/still-struggling.html</loc>
+    <lastmod>2026-12-19</lastmod>
   </url>
 </urlset>
