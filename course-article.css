@@ -200,8 +200,12 @@ section[id]{scroll-margin-top:96px}
 header.hero{position:relative;isolation:isolate;background:var(--cream);text-align:left;padding:clamp(56px,5.6vw,100px) 0}
 header.hero .wrap{width:min(88%,1280px);max-width:none;padding:0;text-align:left}
 header.hero .wrap>*{max-width:min(100%,640px)}
-/* photo on the right, faded into the cream, same as the home page */
-header.hero:after{content:"";position:absolute;inset:0 0 0 auto;width:52%;z-index:-1;background:linear-gradient(90deg,#f8f4e9 0,#f8f4e9d9 6%,#f8f4e94d 19%,transparent 32%),url(guide-hero.webp) 78% 50%/cover no-repeat}
+.guide-photo{display:block;width:100%;height:auto;object-fit:cover;border-radius:20px}
+.privacy-photo{display:block;float:right;width:min(34%,210px);height:auto;margin:0 0 12px 20px;border-radius:14px}
+@media(min-width:761px){
+  header.hero{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);align-items:center;column-gap:5%;padding:clamp(38px,4.2vw,72px) max(6%,calc((100% - 1280px)/2))}
+  header.hero .wrap{width:100%;overflow-wrap:anywhere}
+}
 .badge-pill,.eyebrow{display:flex;align-items:center;gap:12px;width:fit-content;background:none;border:0;border-radius:0;padding:0;color:var(--jade);font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;margin-bottom:18px}
 .badge-pill:before,.eyebrow:before{content:"";height:2px;width:29px;background:var(--gold)}
 .badge-pill.warn{background:none;color:var(--jade);border:0}
@@ -284,7 +288,6 @@ footer{background:var(--tint);color:var(--muted);text-align:center;padding:48px 
 .footer-links a:hover{color:var(--jade)}
 
 @media(max-width:920px){
-  header.hero:after{width:44%}
   .nav-links{display:none}
   .nav-container{flex-wrap:nowrap;gap:12px}
   .nav-brand{font-size:17px;min-height:66px;min-width:0;flex:1 1 auto}
@@ -292,7 +295,7 @@ footer{background:var(--tint);color:var(--muted);text-align:center;padding:48px 
 }
 @media(max-width:760px){
   header.hero{display:flex;flex-direction:column-reverse;padding:0 0 36px}
-  header.hero:after{position:relative;inset:auto;width:100%;aspect-ratio:1.64;max-height:340px;z-index:auto;background:linear-gradient(#f8f4e9 0,transparent 16%),url(guide-hero.webp) 75% 40%/cover no-repeat}
+  .guide-photo{aspect-ratio:1.64;max-height:380px;border-radius:0}
   header.hero .wrap{width:90%;padding-top:28px}
   header.hero .wrap>*{max-width:100%}
 }
